@@ -1,0 +1,6 @@
+com\example\departmentservice\controller\DepartmentController.class
+com\example\departmentservice\service\DepartmentService.class
+com\example\departmentservice\model\Department.class
+com\example\departmentservice\DepartmentServiceApplication.class
+com\example\departmentservice\repository\DepartmentRepository.class
+com\example\departmentservice\cli\DepartmentCLIRunner.class
